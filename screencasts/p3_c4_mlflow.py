@@ -302,8 +302,8 @@ with mlflow.start_run(run_name="catboost_" + region) as run:
         )
         mlflow.log_input(dataset_abstraction)
 
-    feature_importances = catboost_model.get_feature_importance(Pool(X[features_1]))
-    most_important_features = get_features_most_importance(
-        feature_importances, features_1
-    )
+        feature_importances = catboost_model.get_feature_importance(Pool(X[features_1]))
+        most_important_features = get_features_most_importance(
+            feature_importances, features_1
+        )
 
